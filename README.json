@@ -1537,7 +1537,7 @@
             "open_issues": 13,
             "owner": "RobustBench",
             "repo": "robustbench",
-            "stars": 792,
+            "stars": 793,
             "topics": [
               "adversarial-machine-learning",
               "adversarial-robustness",
@@ -3083,7 +3083,7 @@
             "open_issues": 75,
             "owner": "Tencent",
             "repo": "PocketFlow",
-            "stars": 2914,
+            "stars": 2913,
             "topics": [
               "automl",
               "computer-vision",
@@ -3425,7 +3425,7 @@
             "open_issues": 75,
             "owner": "Tencent",
             "repo": "PocketFlow",
-            "stars": 2914,
+            "stars": 2913,
             "topics": [
               "automl",
               "computer-vision",
@@ -3683,7 +3683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:37:28.173Z",
+    "last_updated": "2026-12-03T00:45:12.025Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of neural network pruning resources.",
@@ -3695,7 +3695,7 @@
       "open_issues": 16,
       "owner": "he-y",
       "repo": "Awesome-Pruning",
-      "stars": 2496,
+      "stars": 2497,
       "topics": [
         "awesome-list",
         "model-acceleration",
