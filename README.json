@@ -103,7 +103,7 @@
             "open_issues": 11,
             "owner": "tianyic",
             "repo": "only_train_once_personal_footprint",
-            "stars": 312,
+            "stars": 311,
             "topics": [
               "automl",
               "deep-learning",
@@ -331,7 +331,7 @@
             "open_issues": 4,
             "owner": "IST-DASLab",
             "repo": "OBC",
-            "stars": 137,
+            "stars": 135,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -418,7 +418,7 @@
             "open_issues": 12,
             "owner": "NVlabs",
             "repo": "HALP",
-            "stars": 73,
+            "stars": 74,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -460,7 +460,7 @@
             "open_issues": 2,
             "owner": "OPTML-Group",
             "repo": "BiP",
-            "stars": 117,
+            "stars": 118,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -1220,7 +1220,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2023-02-21T00:12:05Z",
-            "open_issues": 16,
+            "open_issues": 18,
             "owner": "HazyResearch",
             "repo": "fly",
             "stars": 224,
@@ -1315,7 +1315,7 @@
             "open_issues": 1,
             "owner": "MingSun-Tse",
             "repo": "SRP",
-            "stars": 29,
+            "stars": 28,
             "topics": [
               "model-compression",
               "neural-network-pruning",
@@ -1534,10 +1534,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-04-14T01:24:12Z",
-            "open_issues": 13,
+            "open_issues": 12,
             "owner": "RobustBench",
             "repo": "robustbench",
-            "stars": 793,
+            "stars": 790,
             "topics": [
               "adversarial-machine-learning",
               "adversarial-robustness",
@@ -1592,7 +1592,7 @@
             "open_issues": 11,
             "owner": "lucaslie",
             "repo": "torchprune",
-            "stars": 163,
+            "stars": 162,
             "topics": [
               "compression",
               "coresets",
@@ -1630,7 +1630,7 @@
             "open_issues": 11,
             "owner": "lucaslie",
             "repo": "torchprune",
-            "stars": 163,
+            "stars": 162,
             "topics": [
               "compression",
               "coresets",
@@ -2150,7 +2150,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2021-07-15T16:25:08Z",
-            "open_issues": 3,
+            "open_issues": 2,
             "owner": "yehuitang",
             "repo": "Pruning",
             "stars": 246,
@@ -2581,7 +2581,7 @@
             "open_issues": 15,
             "owner": "D-X-Y",
             "repo": "AutoDL-Projects",
-            "stars": 1583,
+            "stars": 1580,
             "topics": [
               "autodl",
               "automl",
@@ -2794,7 +2794,7 @@
             "open_issues": 1,
             "owner": "mehtadushy",
             "repo": "SelecSLS-Pytorch",
-            "stars": 339,
+            "stars": 338,
             "topics": [
               "cnn",
               "cvpr2019",
@@ -2827,7 +2827,7 @@
             "open_issues": 6,
             "owner": "NVlabs",
             "repo": "Taylor_pruning",
-            "stars": 324,
+            "stars": 323,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -2848,7 +2848,7 @@
             "open_issues": 1,
             "owner": "lixincn2015",
             "repo": "Partial-Order-Pruning",
-            "stars": 147,
+            "stars": 145,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -2967,7 +2967,7 @@
             "open_issues": 23,
             "owner": "Eric-mingjie",
             "repo": "rethinking-network-pruning",
-            "stars": 1512,
+            "stars": 1513,
             "topics": [
               "convolutional-neural-networks",
               "deep-learning",
@@ -3083,7 +3083,7 @@
             "open_issues": 75,
             "owner": "Tencent",
             "repo": "PocketFlow",
-            "stars": 2913,
+            "stars": 2912,
             "topics": [
               "automl",
               "computer-vision",
@@ -3227,7 +3227,7 @@
             "open_issues": 3,
             "owner": "arunmallya",
             "repo": "packnet",
-            "stars": 244,
+            "stars": 245,
             "topics": []
           },
           "first_seen": "2026-08-28T14:26:32.621Z"
@@ -3399,7 +3399,7 @@
             "open_issues": 23,
             "owner": "Eric-mingjie",
             "repo": "rethinking-network-pruning",
-            "stars": 1512,
+            "stars": 1513,
             "topics": [
               "convolutional-neural-networks",
               "deep-learning",
@@ -3425,7 +3425,7 @@
             "open_issues": 75,
             "owner": "Tencent",
             "repo": "PocketFlow",
-            "stars": 2913,
+            "stars": 2912,
             "topics": [
               "automl",
               "computer-vision",
@@ -3503,7 +3503,7 @@
             "language": null,
             "license": null,
             "last_commit": "2021-08-25T14:37:18Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "memoiry",
             "repo": "Awesome-model-compression-and-acceleration",
             "stars": 664,
@@ -3524,10 +3524,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2025-04-04T12:12:45Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "MingSun-Tse",
             "repo": "Efficient-Deep-Learning",
-            "stars": 959,
+            "stars": 958,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -3579,10 +3579,10 @@
             "language": null,
             "license": null,
             "last_commit": "2021-06-19T07:06:34Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "guan-yuan",
             "repo": "Awesome-AutoML-and-Lightweight-Models",
-            "stars": 852,
+            "stars": 849,
             "topics": [
               "architecture-search",
               "automated-feature-engineering",
@@ -3616,10 +3616,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-11-02T02:16:19Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "chester256",
             "repo": "Model-Compression-Papers",
-            "stars": 402,
+            "stars": 403,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -3643,7 +3643,7 @@
             "language": null,
             "license": null,
             "last_commit": "2023-02-10T02:34:12Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "lhyfst",
             "repo": "knowledge-distillation-papers",
             "stars": 766,
@@ -3683,7 +3683,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-03T00:45:12.025Z",
+    "last_updated": "2027-01-02T09:26:41.028Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of neural network pruning resources.",
@@ -3695,7 +3695,7 @@
       "open_issues": 16,
       "owner": "he-y",
       "repo": "Awesome-Pruning",
-      "stars": 2497,
+      "stars": 2494,
       "topics": [
         "awesome-list",
         "model-acceleration",
